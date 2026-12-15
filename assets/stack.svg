@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="53" viewBox="0 0 920 53">
+<rect width="920" height="53" rx="16" fill="#0a0a0f"/>
+<style>@media(prefers-reduced-motion:no-preference){.blink{animation:pulse 1.4s infinite alternate}.lift{animation:float 4s ease-in-out infinite alternate}}@keyframes pulse{to{opacity:.15}}@keyframes float{to{transform:translateY(-8px)}}</style>
+<rect x="4" y="5" width="50" height="43" rx="7" fill="#00ff9d" opacity=".10"/><text text-anchor="middle" x="29" y="33" font-family="Consolas, monospace" font-size="18" font-weight="400" fill="#00ff9d">C#</text>
+<rect x="72" y="5" width="72" height="43" rx="7" fill="#00ff9d" opacity=".10"/><text text-anchor="middle" x="108" y="33" font-family="Consolas, monospace" font-size="18" font-weight="400" fill="#00ff9d">.NET</text>
+<rect x="162" y="5" width="134" height="43" rx="7" fill="#4fc3f7" opacity=".10"/><text text-anchor="middle" x="229" y="33" font-family="Consolas, monospace" font-size="18" font-weight="400" fill="#4fc3f7">SQL Server</text>
+<rect x="314" y="5" width="82" height="43" rx="7" fill="#4fc3f7" opacity=".10"/><text text-anchor="middle" x="355" y="33" font-family="Consolas, monospace" font-size="18" font-weight="400" fill="#4fc3f7">Azure</text>
+<rect x="414" y="5" width="62" height="43" rx="7" fill="#4fc3f7" opacity=".10"/><text text-anchor="middle" x="445" y="33" font-family="Consolas, monospace" font-size="18" font-weight="400" fill="#4fc3f7">AWS</text>
+<rect x="494" y="5" width="95" height="43" rx="7" fill="#bb86fc" opacity=".10"/><text text-anchor="middle" x="541.5" y="33" font-family="Consolas, monospace" font-size="18" font-weight="400" fill="#bb86fc">Python</text>
+<rect x="607" y="5" width="95" height="43" rx="7" fill="#bb86fc" opacity=".10"/><text text-anchor="middle" x="654.5" y="33" font-family="Consolas, monospace" font-size="18" font-weight="400" fill="#bb86fc">Docker</text>
+<rect x="720" y="5" width="196" height="43" rx="7" fill="#bb86fc" opacity=".10"/><text text-anchor="middle" x="818" y="33" font-family="Consolas, monospace" font-size="18" font-weight="400" fill="#bb86fc">Kubernetes</text>
+</svg>
